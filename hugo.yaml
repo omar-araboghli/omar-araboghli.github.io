@@ -1,0 +1,244 @@
+baseURL: "https://omar-araboghli.github.io/"
+locale: "en-us"
+title: "Omar Arab Oghli"
+
+# Pull the theme as a Hugo Module.
+module:
+  imports:
+    - path: github.com/gurusabarish/hugo-profile
+
+# Output formats per page kind.
+outputs:
+  home:
+    - "HTML"
+    - "RSS"
+    - "JSON"
+  page:
+    - "HTML"
+    - "RSS"
+
+enableRobotsTXT: true
+
+pagination:
+  pagerSize: 3
+
+# Allow raw HTML in markdown (theme partials need this).
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+# Top-nav extras (Blog/Gallery sit alongside the in-page anchors).
+menus:
+  main:
+    - identifier: blog
+      name: Blog
+      title: Blog posts
+      url: /blogs
+      weight: 1
+
+# All theme params live below. Edit values; structure mirrors hugo-profile/exampleSite.
+params:
+  title: "Omar Arab Oghli"
+  description: "Personal site of Omar Arab Oghli — resume and portfolio."
+  favicon: "/fav.png"
+
+  useBootstrapCDN: false
+  mathjax: false
+  animate: true
+
+  theme:
+    # Uncomment to lock light/dark mode.
+    # disableThemeToggle: true
+    # defaultTheme: "light"
+
+  font:
+    fontSize: 1rem
+    fontWeight: 400
+    lineHeight: 1.5
+    textAlign: left
+
+  navbar:
+    align: ms-auto
+    brandName: "Omar Arab Oghli"
+    disableSearch: false
+    stickyNavBar:
+      enable: true
+      showOnScrollUp: true
+    enableSeparator: false
+    menus:
+      disableAbout: false
+      disableExperience: false
+      disableEducation: false
+      disableProjects: false
+      disableAchievements: true
+      disableContact: false
+
+  # ----- Hero section (top of homepage) -----
+  hero:
+    enable: true
+    intro: "Hi, my name is"
+    title: "Omar."
+    subtitle: "TODO: one-line tagline (e.g. 'I build resilient backend systems')"
+    content: "TODO: 2–3 sentences about who you are and what you focus on."
+    image: /images/hero.svg
+    bottomImage:
+      enable: true
+    button:
+      enable: true
+      name: "Resume"
+      url: "/files/resume.pdf"
+      download: true
+      newPage: false
+    socialLinks:
+      fontAwesomeIcons:
+        - icon: fab fa-github
+          url: https://github.com/omar-araboghli
+        - icon: fab fa-linkedin
+          url: "https://www.linkedin.com/in/TODO"
+
+  # ----- About -----
+  about:
+    enable: true
+    title: "About Me"
+    image: "/images/me.png"
+    content: |-
+      TODO: Replace this with a longer bio (2–4 paragraphs).
+
+      Talk about your background, what you currently work on, and what kinds of
+      problems excite you. Markdown links work: [example](https://example.com).
+    skills:
+      enable: true
+      title: "Here are a few technologies I've been working with recently:"
+      items:
+        - "TODO: Skill 1"
+        - "TODO: Skill 2"
+        - "TODO: Skill 3"
+        - "TODO: Skill 4"
+
+  # ----- Experience -----
+  experience:
+    enable: true
+    items:
+      - company: "TODO: Company name"
+        companyUrl: "https://example.com"
+        jobs:
+          - name: "TODO: Job title"
+            date: "TODO: Start date – present"
+            content: |
+              TODO: What did you do? Use bullets for impact:
+              - Shipped X that resulted in Y.
+              - Led Z initiative with N people.
+            info:
+              content: "TODO: short summary tooltip"
+            featuredItems:
+              fontAwesomeIcons:
+                - icon: fa-brands fa-react
+                  url: https://react.dev/
+                  tooltip: "TODO: tech you used here"
+      - company: "TODO: Previous company"
+        companyUrl: "https://example.com"
+        jobs:
+          - name: "TODO: Job title"
+            date: "TODO: dates"
+            content: "TODO: what you did."
+
+  # ----- Education -----
+  education:
+    enable: true
+    index: false
+    items:
+      - title: "TODO: Degree (e.g. M.Sc. in Computer Science)"
+        school:
+          name: "TODO: University name"
+          url: "https://example.org"
+        date: "TODO: 20XX – 20XX"
+        GPA: "TODO: GPA / grade (optional)"
+        content: |-
+          TODO: thesis title, key courses, or extracurriculars.
+        featuredLink:
+          enable: false
+          name: "Transcript"
+          url: "https://example.com"
+      - title: "TODO: Earlier degree"
+        school:
+          name: "TODO: University name"
+          url: "https://example.org"
+        date: "TODO: 20XX – 20XX"
+        GPA: "TODO: GPA / grade (optional)"
+
+  # ----- Projects (homepage portfolio grid) -----
+  projects:
+    enable: true
+    items:
+      - title: "TODO: Project name"
+        content: "TODO: One-paragraph description of what it does and why it matters."
+        image: /images/projects/placeholder.png
+        featured:
+          name: "Demo"
+          link: "https://example.com"
+        badges:
+          - "TODO: Stack 1"
+          - "TODO: Stack 2"
+        links:
+          - icon: fab fa-github
+            url: "https://github.com/omar-araboghli/TODO-repo"
+
+      - title: "TODO: Second project"
+        content: "TODO: Description."
+        image: /images/projects/placeholder.png
+        badges:
+          - "TODO: Stack"
+        links:
+          - icon: fab fa-github
+            url: "https://github.com/omar-araboghli/TODO-repo"
+
+  # ----- Achievements (disabled by default in navbar.menus above) -----
+  achievements:
+    enable: false
+    items: []
+
+  # ----- Contact -----
+  contact:
+    enable: true
+    content: "My inbox is open — questions, opportunities, or just hi."
+    btnName: "Email me"
+    btnLink: "mailto:omar.araboghli@outlook.com"
+    # formspree:
+    #   enable: true
+    #   formId: TODO
+
+  footer:
+    recentPosts:
+      path: "blogs"
+      count: 3
+      title: Recent Posts
+      enable: true
+      disableFeaturedImage: false
+    socialNetworks:
+      github: https://github.com/omar-araboghli
+      linkedin: "https://www.linkedin.com/in/TODO"
+
+  listPages:
+    disableFeaturedImage: false
+
+  singlePages:
+    socialShare: true
+    readTime:
+      enable: true
+      content: "min read"
+    scrollprogress:
+      enable: true
+    tags:
+      openInNewTab: true
+
+  terms:
+    read: "Read"
+    toc: "Table Of Contents"
+    copyright: "All rights reserved"
+    emailText: "Check out this site"
+
+  datesFormat:
+    article: "Jan 2, 2006"
+    articleList: "Jan 2, 2006"
+    articleRecent: "Jan 2, 2006"
